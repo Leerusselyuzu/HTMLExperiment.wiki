@@ -11,3 +11,6 @@ Conditional styling on the income box to show a user when their income isn't out
 Remove the copy that sets out how quickly a users expenses are going to run out
 
 Fix the visual bug that has the dialog being displayed on page load
+
+Desktop view
+ipad view
