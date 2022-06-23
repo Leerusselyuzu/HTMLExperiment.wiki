@@ -14,3 +14,5 @@ Fix the visual bug that has the dialog being displayed on page load
 
 Desktop view
 ipad view
+
+add a sticky bar to the bottom of the screen to contain the submit button in view for all users
