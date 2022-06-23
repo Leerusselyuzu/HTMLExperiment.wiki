@@ -16,3 +16,5 @@ Desktop view
 ipad view
 
 add a sticky bar to the bottom of the screen to contain the submit button in view for all users
+
+Add validation to input form that only accepts numbers in amount field + sets both inputs to be required. This will set the submit button to disabled until they are set
