@@ -2,7 +2,7 @@ Welcome to the HTMLExperiment wiki!
 
 Roadmap: 
 
-Add the ability for a user to add a new input value to either the expense/asset/income categories
+fix issue where add button on dialog doesnt clear the values from the inputs
 Ability for a user to delete an entry 
 Backend database integration to store value of a users input 
 
